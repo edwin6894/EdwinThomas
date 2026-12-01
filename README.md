@@ -9,7 +9,6 @@ I'm a 20-year-old software developer currently pursuing my Integrated Master of 
 ### 🧑‍💻 About Me
 - 🎓 **Education:** Integrated MCA (IMCA) @ De Paul Institute of Science and Technology, Angamaly
 - 📍 **Location:** Kerala, India / Dubai, UAE
-- 💼 **Campus Roles:** Active Member of the College TCS iON Exam Assessment Staff
 - 🎯 **Goal:** Working toward becoming a Full-Stack Software Engineer
 - ⚡ **Beyond Code:** Left-handed batsman ,calisthenics practitioner , competitive arm wrestler , and anime enthusiast
 
@@ -50,7 +49,7 @@ I'm a 20-year-old software developer currently pursuing my Integrated Master of 
 - ** TruthLENS** — A client-side AI image forensics web app built with HTML, CSS, JavaScript, and ONNX / Multi-Crop Vision Transformers to detect AI-generated, manipulated, or re-encoded images.
 - ** DetectX** — A glassmorphism web and Electron desktop hardware-detection tool that identifies CPU architectures/codenames, iGPUs, dedicated GPUs, and system RAM in real time alongside software and game compatibility.
 - ** Statistic Tools Web** — An interactive web platform featuring 30+ statistical operations, dynamic Chart.js visualizations, SheetJS Excel exports, and an Appwrite backend.
-- ** AutoFinish** — A C# Windows desktop utility designed to schedule system shutdowns and restarts seamlessly around Windows updates.
+- ** AutoFinish** — A C# Windows desktop utility designed to schedule system shutdowns and restarts seamlessly around Windows updates. (UNDER DEVELOPMENT!!)
 
 ---
 
